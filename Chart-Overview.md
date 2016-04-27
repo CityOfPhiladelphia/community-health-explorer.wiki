@@ -1,4 +1,4 @@
-### Dynamically Generated
+### Dynamically Generated Charts
 
 Charts for the explorer are created dynamically directly from the CSV files in the `_data` directory (the same files you edit via the web spreadsheet interface). This means that if you decided to add another indicator on the `Citywide Over Time` page, you would simply add a line to that spreadsheet, making sure to fill the required fields:
 - Category
