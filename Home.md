@@ -10,6 +10,7 @@
 - Securely Accessible from anywhere on the web, updates site automatically
 - Versioning of data: can be rolled back if needed, or bulk upload refreshed data in same format (via OIT)*
 - Deep linking: each Category and Indicator heading is available as a link that can be used to link directly to that chart on the page; useful for citations or sharing on social media.
+- Fully open source, which means another city could reuse the code to build their own explorer
 
      _*not available in previous version using Tableau_
 
