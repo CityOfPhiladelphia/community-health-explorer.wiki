@@ -11,3 +11,6 @@ The remainder of the fields are optional, and will only populate if they have co
 This screenshot shows how fields are populated in the application:
 
 ![screenshot](https://cloud.githubusercontent.com/assets/2152151/14852831/ce768b8a-0c56-11e6-9825-fbcd0fec59e7.jpg)
+
+
+### [Next: Maintaining & Updating Data](https://github.com/CityOfPhiladelphia/community-health-explorer/wiki/Maintaining-and-Updating-Data)
