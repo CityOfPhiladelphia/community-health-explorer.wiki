@@ -4,7 +4,7 @@
 
 ##### Access to Edit Data
 - Create an account at [Github.com](https://github.com) using your City email address
-  - OIT will grant users access to the [PublicHealth](https://github.com/orgs/CityOfPhiladelphia/teams/publichealth) team 
+  - ODDT will grant users access to the [PublicHealth](https://github.com/orgs/CityOfPhiladelphia/teams/publichealth) team 
 - Visit [prose.io](http://prose.io/#CityOfPhiladelphia/community-health-report/) and if prompted, log in using your Github account. 
 - Select the [Community Health Explorer](http://prose.io/#CityOfPhiladelphia/community-health-explorer) repository
 
