@@ -19,3 +19,5 @@ You can use markdown within the prose editor to alter the appearance of the text
 **Note:** Data will be automatically versioned upon save. In the event of an editing error, ODDT is able to revert large scale edits.
 
 **Important**: Edits made to text and data will be visible in production (live site) once saved - use with caution.
+
+###[Back to Wiki Home](https://github.com/CityOfPhiladelphia/community-health-explorer/wiki)
